@@ -2,9 +2,7 @@
 name = "datasette-dashboards"
 description = "Datasette plugin to create interactive data dashboards"
 version = "0.8.0"
-authors = [
-    { name = "Romain Clement", email = "git@romain-clement.net" }
-]
+authors = []
 license = "Apache-2.0"
 readme = "README.md"
 requires-python = ">=3.10,<3.15"
@@ -39,9 +37,9 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/rclement/datasette-dashboards"
-Issues = "https://github.com/rclement/datasette-dashboards/issues"
-Changelog = "https://github.com/rclement/datasette-dashboards/blob/main/CHANGELOG.md"
+Repository = "https://github.com/datasette-dashboards/datasette-dashboards"
+Issues = "https://github.com/datasette-dashboards/datasette-dashboards/issues"
+Changelog = "https://github.com/datasette-dashboards/datasette-dashboards/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [

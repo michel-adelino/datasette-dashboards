@@ -1,9 +1,9 @@
 title: Datasette Dashboards Demo
-about: rclement/datasette-dashboards
-about_url: https://github.com/rclement/datasette-dashboards
+about: datasette-dashboards
+about_url: https://github.com/datasette-dashboards/datasette-dashboards
 description_html: |-
   <div class="message-info">
-    <p>Welcome to the <a href="https://github.com/rclement/datasette-dashboards">Datasette Dashboards plugin</a> demo!</p>
+    <p>Welcome to the <a href="https://github.com/datasette-dashboards/datasette-dashboards">Datasette Dashboards plugin</a> demo!</p>
     <ul class="bullets">
       <li>Browse dashboards at <a href="/-/dashboards">/-/dashboards</a></li>
       <li>See an example of an embedded dashboard within a custom page at <a href="/embedded_dashboard">/embedded_dashboard</a></li>

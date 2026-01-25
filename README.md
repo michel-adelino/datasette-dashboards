@@ -2,18 +2,12 @@
 
 > Datasette plugin to create interactive data dashboards
 
-[![PyPI](https://img.shields.io/pypi/v/datasette-dashboards.svg)](https://pypi.org/project/datasette-dashboards/)
-[![CI/CD](https://github.com/rclement/datasette-dashboards/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/rclement/datasette-dashboards/actions/workflows/ci-cd.yml)
-[![Coverage Status](https://img.shields.io/codecov/c/github/rclement/datasette-dashboards)](https://codecov.io/gh/rclement/datasette-dashboards)
-[![License](https://img.shields.io/github/license/rclement/datasette-dashboards)](https://github.com/rclement/datasette-dashboards/blob/master/LICENSE)
 
 Try out a live demo at [https://datasette-dashboards-demo.vercel.app](https://datasette-dashboards-demo.vercel.app/-/dashboards)
 
 **WARNING**: this plugin is still experimental and not ready for production.
 Some breaking changes might happen between releases before reaching a stable version.
 Use it at your own risks!
-
-![Datasette Dashboards Demo](https://raw.githubusercontent.com/rclement/datasette-dashboards/master/demo/datasette-dashboards-demo.png)
 
 ## Installation
 
@@ -357,5 +351,3 @@ uv run datasette \
 ## License
 
 Licensed under Apache License, Version 2.0
-
-Copyright (c) 2021 - present Romain Clement
